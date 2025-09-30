@@ -57,9 +57,9 @@
     ]
   },
   "scripts": {
-    "dev": "nodemon",
-    "start": "node --loader ts-node/esm --experimental-specifier-resolution=node build/app.js",
-    "build": "tsc",
+    "dev": "node init && nodemon",
+    "start": "node init && node --loader ts-node/esm --experimental-specifier-resolution=node build/app.js",
+    "build": "node init && tsc",
     "prepare": "cd .. && husky install Backend/.husky"
   },
   "author": "",
